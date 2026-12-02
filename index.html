@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Essien — Gospel singer and worship leader</title>
+  <meta name="description" content="Listen to Essien's songs, find upcoming worship nights, and book him for your church or event.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,300..600;1,6..72,300..500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <a class="wordmark" href="#top">Essien</a>
+    <nav aria-label="Main">
+      <ul>
+        <li><a href="#music">Music</a></li>
+        <li><a href="#events">Events</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#contact">Booking</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main">
+    <!-- Hero -->
+    <section class="hero" id="top">
+      <div class="hero-text">
+        <h1 class="hero-name">Essien</h1>
+        <p class="hero-line">Gospel singer and worship leader. Songs written for the church, sung for the whole room.</p>
+        <div class="hero-actions">
+          <a class="btn btn-solid" href="#music">Listen to the music</a>
+          <a class="btn btn-quiet" href="#events">See upcoming events</a>
+        </div>
+      </div>
+      <figure class="hero-photo">
+        <picture>
+          <source srcset="images/worship-color.webp" type="image/webp">
+          <img src="images/worship-color.jpg" width="1400" height="1750"
+               alt="A worshipper in a white robe and striped stole holds up a banner with her eyes closed, lit by warm stage light.">
+        </picture>
+        <figcaption>The Name of Jesus, 2024</figcaption>
+      </figure>
+    </section>
+
+    <!-- Music -->
+    <section class="section" id="music" aria-labelledby="music-title">
+      <div class="section-head">
+        <h2 id="music-title">Music</h2>
+        <p>New songs and live worship recordings. Press play for a preview, or listen in full on your favourite app.</p>
+        <ul class="platforms">
+          <li><a href="#">Spotify</a></li>
+          <li><a href="#">Apple Music</a></li>
+          <li><a href="#">YouTube</a></li>
+          <li><a href="#">Audiomack</a></li>
+        </ul>
+      </div>
+
+      <!-- To add a preview, put the audio file in /audio and set data-src on the row. -->
+      <ol class="tracks">
+        <li class="track" data-src="">
+          <button class="play" type="button" aria-label="Play The Name of Jesus"><span class="icon" aria-hidden="true"></span></button>
+          <span class="track-title">The Name of Jesus</span>
+          <span class="track-note">Live</span>
+          <span class="track-time">5:42</span>
+        </li>
+        <li class="track" data-src="">
+          <button class="play" type="button" aria-label="Play Morning Has Come"><span class="icon" aria-hidden="true"></span></button>
+          <span class="track-title">Morning Has Come</span>
+          <span class="track-note">Single</span>
+          <span class="track-time">4:08</span>
+        </li>
+        <li class="track" data-src="">
+          <button class="play" type="button" aria-label="Play Yesu Ye"><span class="icon" aria-hidden="true"></span></button>
+          <span class="track-title">Yesu Ye</span>
+          <span class="track-note">Single</span>
+          <span class="track-time">3:55</span>
+        </li>
+        <li class="track" data-src="">
+          <button class="play" type="button" aria-label="Play Still Water"><span class="icon" aria-hidden="true"></span></button>
+          <span class="track-title">Still Water</span>
+          <span class="track-note">Acoustic</span>
+          <span class="track-time">4:31</span>
+        </li>
+        <li class="track" data-src="">
+          <button class="play" type="button" aria-label="Play Hallelujah Is Enough"><span class="icon" aria-hidden="true"></span></button>
+          <span class="track-title">Hallelujah Is Enough</span>
+          <span class="track-note">Live</span>
+          <span class="track-time">6:17</span>
+        </li>
+      </ol>
+      <p class="player-status" role="status" aria-live="polite"></p>
+    </section>
+
+    <!-- Events -->
+    <section class="section" id="events" aria-labelledby="events-title">
+      <div class="section-head">
+        <h2 id="events-title">Events</h2>
+        <p>Worship nights, church services and concerts. Entry is free unless a ticket is listed.</p>
+      </div>
+
+      <ul class="events">
+        <li class="event">
+          <time datetime="2026-12-20"><span class="day">20</span> <span class="month">Dec</span></time>
+          <div class="event-info">
+            <h3>Carols and Worship Night</h3>
+            <p>Christ the King Church, Accra</p>
+          </div>
+          <a class="btn btn-quiet" href="#">Get details</a>
+        </li>
+        <li class="event">
+          <time datetime="2026-12-31"><span class="day">31</span> <span class="month">Dec</span></time>
+          <div class="event-info">
+            <h3>Crossover Service</h3>
+            <p>Watch live on YouTube</p>
+          </div>
+          <a class="btn btn-quiet" href="#">Get details</a>
+        </li>
+        <li class="event">
+          <time datetime="2027-02-14"><span class="day">14</span> <span class="month">Feb</span></time>
+          <div class="event-info">
+            <h3>The Name of Jesus 2027</h3>
+            <p>National Theatre, Accra</p>
+          </div>
+          <a class="btn btn-solid" href="#">Get tickets</a>
+        </li>
+        <li class="event">
+          <time datetime="2027-03-28"><span class="day">28</span> <span class="month">Mar</span></time>
+          <div class="event-info">
+            <h3>Easter Praise</h3>
+            <p>Prempeh Assembly Hall, Kumasi</p>
+          </div>
+          <a class="btn btn-quiet" href="#">Get details</a>
+        </li>
+      </ul>
+    </section>
+
+    <!-- About -->
+    <section class="section about" id="about" aria-labelledby="about-title">
+      <h2 id="about-title" class="visually-hidden">About Essien</h2>
+      <p class="about-lead">“I sing so people can stop performing and simply worship.”</p>
+      <div class="about-body">
+        <p>Essien began leading worship in his church choir as a teenager and has spent the years since writing songs that congregations can sing together, in English and in Twi.</p>
+        <p>He leads worship nights across Ghana, ministers at church conferences, and hosts The Name of Jesus, an annual night of praise that brings choirs, banners and thousands of voices into one room.</p>
+        <p>His music sits between choir tradition and modern worship: simple melodies, honest words, and room for the congregation to carry the song.</p>
+      </div>
+    </section>
+
+    <!-- Moments -->
+    <section class="section moments" aria-labelledby="moments-title">
+      <div class="section-head">
+        <h2 id="moments-title">From the room</h2>
+      </div>
+      <figure class="moment">
+        <picture>
+          <source srcset="images/worship-bw.webp" type="image/webp">
+          <img src="images/worship-bw.jpg" width="1800" height="1200" loading="lazy"
+               alt="Black and white photo of worshippers in white holding a banner that reads 2024 The Name of Jesus.">
+        </picture>
+        <figcaption>The Name of Jesus, 2024. Photo by Bush Photography.</figcaption>
+      </figure>
+    </section>
+
+    <!-- Contact -->
+    <section class="section contact" id="contact" aria-labelledby="contact-title">
+      <h2 id="contact-title">Booking</h2>
+      <p>To invite Essien to minister at your church, conference or event, send the date, venue and expected audience.</p>
+      <a class="contact-email" href="mailto:booking@example.com">booking@example.com</a>
+      <ul class="socials">
+        <li><a href="#">Instagram</a></li>
+        <li><a href="#">YouTube</a></li>
+        <li><a href="#">TikTok</a></li>
+        <li><a href="#">Facebook</a></li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>© <span id="year">2026</span> Essien. All glory to God.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
