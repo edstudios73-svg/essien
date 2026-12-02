@@ -13,8 +13,8 @@ Edit `index.html`:
 - **Next At His Feet date**: the "Next edition" block (currently "Date to be announced").
 - **Past editions**: add a new row to the events list, and put its flyer in `images/flyers/`.
 - **Music**: the YouTube video id is on the `.yt` button (`data-id`). Swap it for a newer video any time.
-- **Hero carousel**: square photos in `images/cover/` (01–10, `.webp` + `.jpg`). Each slide's `data-title` is the "Now playing" text.
+- **Hero slideshow**: background photos in `images/hero/` (`NN-l.webp` for large screens, `NN-s.webp` for phones). Speed is `ms` in `script.js` and `--slide` in `styles.css` (1.5 seconds).
 - **Contact**: phone numbers and socials (YouTube, TikTok, Facebook) in the hero and at the bottom.
-- **Brand**: logo files in `images/brand/`. Teal `#05D6BD` comes from the logo.
+- **Brand**: logo files in `images/brand/`. The only colours are the logo navy `#0A1648` and white.
 
-Photos are in `images/` (At His Feet Experience 2026, by Bush Photography). `gallery/` holds the large versions, `thumbs/` the grid versions.
+Photos are in `images/` (At His Feet Experience 2026, by Bush Photography). `gallery/` holds the large versions, `thumbs/` the grid versions. Studio portraits: `portrait-*.jpg`.

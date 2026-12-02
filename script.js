@@ -1,43 +1,44 @@
 (function () {
   const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
-  /* ---------- Hero album carousel ---------- */
-  const album = document.querySelector('.album');
-  if (album) {
-    const slides = Array.from(album.querySelectorAll('.slide'));
-    const fill = album.querySelector('.player-fill');
-    const title = album.querySelector('.player-track');
-    const count = album.querySelector('.cur');
-    const playBtn = album.querySelector('.pc-play');
-    const ms = 2000;
+  /* ---------- Hero background slideshow ---------- */
+  const hero = document.querySelector('.hero');
+  if (hero) {
+    const slides = Array.from(hero.querySelectorAll('.bg'));
+    const bars = Array.from(hero.querySelectorAll('.bars i'));
+    const toggle = hero.querySelector('.slide-toggle');
+    const ms = 1500;
     let index = 0;
     let timer = null;
     let paused = reduceMotion;
+    let ready = false;
 
-    // Load the rest of the covers once the page is up, so changes are instant.
-    window.addEventListener('load', () => {
-      slides.forEach((s) => s.querySelectorAll('img, source').forEach((el) => el.removeAttribute('loading')));
-    });
+    // Fetch the other photos after the first one shows, so each change is instant.
+    function preload() {
+      if (ready) return;
+      ready = true;
+      slides.slice(1).forEach((img) => { if (img.decode) img.decode().catch(() => {}); });
+    }
 
-    function restartFill() {
-      fill.classList.remove('run');
-      void fill.offsetWidth; // restart the animation
-      if (!paused) fill.classList.add('run');
+    function paintBars() {
+      bars.forEach((b, i) => {
+        b.classList.remove('on');
+        b.classList.toggle('done', i < index);
+      });
+      const cur = bars[index];
+      void cur.offsetWidth; // restart the fill
+      cur.classList.add('on');
     }
 
     function go(i) {
       slides[index].classList.remove('is-active');
       index = (i + slides.length) % slides.length;
       const s = slides[index];
+      s.style.animation = 'none';
+      void s.offsetWidth;
+      s.style.animation = '';
       s.classList.add('is-active');
-      // restart the slow zoom on the new frame
-      const img = s.querySelector('img');
-      img.style.animation = 'none';
-      void img.offsetWidth;
-      img.style.animation = '';
-      title.textContent = s.dataset.title;
-      count.textContent = String(index + 1).padStart(2, '0');
-      restartFill();
+      paintBars();
       schedule();
     }
 
@@ -48,17 +49,16 @@
 
     function setPaused(p) {
       paused = p;
-      album.classList.toggle('is-paused', p);
-      playBtn.setAttribute('aria-label', p ? 'Play slideshow' : 'Pause slideshow');
-      if (p) { clearTimeout(timer); } else { restartFill(); schedule(); }
+      hero.classList.toggle('is-paused', p);
+      toggle.setAttribute('aria-label', p ? 'Play slideshow' : 'Pause slideshow');
+      if (p) clearTimeout(timer); else { paintBars(); schedule(); }
     }
 
-    playBtn.addEventListener('click', () => setPaused(!paused));
-    album.querySelector('.pc-next').addEventListener('click', () => go(index + 1));
-    album.querySelector('.pc-prev').addEventListener('click', () => go(index - 1));
+    toggle.addEventListener('click', () => setPaused(!paused));
     document.addEventListener('visibilitychange', () => {
       if (document.hidden) clearTimeout(timer); else schedule();
     });
+    if (document.readyState === 'complete') preload(); else window.addEventListener('load', preload);
 
     setPaused(paused);
   }
