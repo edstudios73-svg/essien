@@ -1,17 +1,18 @@
-# Essien
+# John Essien Music
 
-A minimal portfolio website for a gospel singer: music, events, about, photos and booking.
+Portfolio website for gospel minister John Essien, host of At His Feet at Christian Service Church, East Legon.
 
-Plain HTML, CSS and JavaScript. Open `index.html` in a browser, or deploy the folder as a static site.
+Live: https://essien.vercel.app
+
+Plain HTML, CSS and JavaScript, no build step.
 
 ## Updating content
 
-Edit `index.html`. Things that are still placeholders:
+Edit `index.html`:
 
-- Artist name, bio and quote
-- Song titles and lengths. To add a preview, put an audio file in `audio/` and set `data-src="audio/file.mp3"` on the song's row.
-- Streaming and social links (currently `#`)
-- Event dates, venues and links
-- Booking email (`booking@example.com`)
+- **Next At His Feet date**: the "Next edition" block (currently "Date to be announced").
+- **Past editions**: add a new row to the events list, and put its flyer in `images/flyers/`.
+- **Music**: currently links to TikTok. Add songs or streaming links when the live recording is out.
+- **Contact**: phone numbers and socials at the bottom.
 
-Photos are in `images/` (from the AHF PHOTOS Drive folder, My Recovery at Christian Service Church, by Bush Photography). `gallery/` holds the large versions, `thumbs/` the grid versions.
+Photos are in `images/` (At His Feet Experience 2026, by Bush Photography). `gallery/` holds the large versions, `thumbs/` the grid versions.
