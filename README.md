@@ -14,4 +14,4 @@ Edit `index.html`. Things that are still placeholders:
 - Event dates, venues and links
 - Booking email (`booking@example.com`)
 
-Photos are in `images/` (event photos by Bush Photography).
+Photos are in `images/` (from the AHF PHOTOS Drive folder, My Recovery at Christian Service Church, by Bush Photography). `gallery/` holds the large versions, `thumbs/` the grid versions.
