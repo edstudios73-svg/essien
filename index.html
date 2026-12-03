@@ -8,16 +8,16 @@
   <meta name="theme-color" content="#0A1648">
   <meta property="og:title" content="John Essien Music">
   <meta property="og:description" content="Gospel minister, worship leader and host of At His Feet.">
-  <meta property="og:image" content="https://essien.vercel.app/images/portrait-smile.jpg">
+  <meta property="og:image" content="https://essien.vercel.app/images/portrait-black.jpg">
   <link rel="icon" href="favicon.png" type="image/png">
   <link rel="apple-touch-icon" href="images/brand/apple-touch-icon.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&family=Martian+Mono:wght@400;600;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
     <symbol id="i-play" viewBox="0 0 24 24"><path fill="currentColor" d="M8 5.5v13a1 1 0 0 0 1.5.86l10.4-6.5a1 1 0 0 0 0-1.72L9.5 4.64A1 1 0 0 0 8 5.5Z"/></symbol>
     <symbol id="i-pause" viewBox="0 0 24 24"><path fill="currentColor" d="M7 5h3.5v14H7zM13.5 5H17v14h-3.5z"/></symbol>
     <symbol id="i-mic" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" d="M12 3a3 3 0 0 1 3 3v6a3 3 0 0 1-6 0V6a3 3 0 0 1 3-3Zm-6 9a6 6 0 0 0 12 0M12 18v3m-3.5 0h7"/></symbol>
@@ -26,6 +26,7 @@
     <symbol id="i-youtube" viewBox="0 0 24 24"><path fill="currentColor" d="M23 7.2a3 3 0 0 0-2.1-2.1C19 4.6 12 4.6 12 4.6s-7 0-8.9.5A3 3 0 0 0 1 7.2 31 31 0 0 0 .5 12 31 31 0 0 0 1 16.8a3 3 0 0 0 2.1 2.1c1.9.5 8.9.5 8.9.5s7 0 8.9-.5a3 3 0 0 0 2.1-2.1c.4-1.6.5-3.2.5-4.8s-.1-3.2-.5-4.8ZM9.7 15.1V8.9l5.8 3.1-5.8 3.1Z"/></symbol>
     <symbol id="i-tiktok" viewBox="0 0 24 24"><path fill="currentColor" d="M16.6 2h-3.4v13.2a2.9 2.9 0 1 1-2.1-2.8V9a6.3 6.3 0 1 0 5.5 6.2V8.6a8 8 0 0 0 4.4 1.3V6.5a4.4 4.4 0 0 1-4.4-4.5Z"/></symbol>
     <symbol id="i-facebook" viewBox="0 0 24 24"><path fill="currentColor" d="M13.5 21v-7.5h2.6l.4-3h-3V8.6c0-.9.3-1.5 1.5-1.5h1.6V4.4a21 21 0 0 0-2.3-.1c-2.3 0-3.9 1.4-3.9 4v2.2H7.8v3h2.6V21h3.1Z"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M5 12h14m-5-5 5 5-5 5"/></symbol>
   </svg>
 
   <a class="skip" href="#main">Skip to content</a>
@@ -36,34 +37,36 @@
     </a>
     <nav aria-label="Main">
       <ul>
+        <li><a href="#about">About</a></li>
         <li><a href="#at-his-feet">At His Feet</a></li>
         <li><a href="#music">Music</a></li>
-        <li><a href="#about">About</a></li>
-        <li><a href="#gallery">Gallery</a></li>
-        <li><a href="#contact">Contact</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="#contact">Booking</a></li>
       </ul>
     </nav>
   </header>
 
   <main id="main">
-    <!-- Hero: full screen, photos changing fast behind -->
     <section class="hero" id="top" aria-label="John Essien">
       <div class="hero-bg" aria-hidden="true">
-        <img class="bg is-active" src="images/hero/01-l.webp" srcset="images/hero/01-s.webp 900w, images/hero/01-l.webp 1800w" sizes="100vw" alt="" style="object-position:50% 30%" fetchpriority="high">
+        <img class="bg is-active" src="images/hero/01-l.webp" srcset="images/hero/01-s.webp 900w, images/hero/01-l.webp 1800w" sizes="100vw" alt="" style="object-position:50% 25%" fetchpriority="high">
         <img class="bg" src="images/hero/02-l.webp" srcset="images/hero/02-s.webp 900w, images/hero/02-l.webp 1800w" sizes="100vw" alt="" style="object-position:50% 30%" decoding="async">
-        <img class="bg" src="images/hero/03-l.webp" srcset="images/hero/03-s.webp 900w, images/hero/03-l.webp 1800w" sizes="100vw" alt="" style="object-position:50% 28%" decoding="async">
-        <img class="bg" src="images/hero/04-l.webp" srcset="images/hero/04-s.webp 900w, images/hero/04-l.webp 1800w" sizes="100vw" alt="" style="object-position:50% 20%" decoding="async">
-        <img class="bg" src="images/hero/05-l.webp" srcset="images/hero/05-s.webp 900w, images/hero/05-l.webp 1800w" sizes="100vw" alt="" style="object-position:40% 35%" decoding="async">
-        <img class="bg" src="images/hero/06-l.webp" srcset="images/hero/06-s.webp 900w, images/hero/06-l.webp 1800w" sizes="100vw" alt="" style="object-position:50% 30%" decoding="async">
-        <img class="bg" src="images/hero/07-l.webp" srcset="images/hero/07-s.webp 900w, images/hero/07-l.webp 1800w" sizes="100vw" alt="" style="object-position:50% 35%" decoding="async">
-        <img class="bg" src="images/hero/08-l.webp" srcset="images/hero/08-s.webp 900w, images/hero/08-l.webp 1800w" sizes="100vw" alt="" style="object-position:50% 25%" decoding="async">
+        <img class="bg" src="images/hero/03-l.webp" srcset="images/hero/03-s.webp 900w, images/hero/03-l.webp 1800w" sizes="100vw" alt="" style="object-position:50% 30%" decoding="async">
+        <img class="bg" src="images/hero/04-l.webp" srcset="images/hero/04-s.webp 900w, images/hero/04-l.webp 1800w" sizes="100vw" alt="" style="object-position:50% 30%" decoding="async">
+        <img class="bg" src="images/hero/05-l.webp" srcset="images/hero/05-s.webp 900w, images/hero/05-l.webp 1800w" sizes="100vw" alt="" style="object-position:50% 25%" decoding="async">
+        <img class="bg" src="images/hero/06-l.webp" srcset="images/hero/06-s.webp 900w, images/hero/06-l.webp 1800w" sizes="100vw" alt="" style="object-position:40% 35%" decoding="async">
+        <img class="bg" src="images/hero/07-l.webp" srcset="images/hero/07-s.webp 900w, images/hero/07-l.webp 1800w" sizes="100vw" alt="" style="object-position:50% 28%" decoding="async">
+        <img class="bg" src="images/hero/08-l.webp" srcset="images/hero/08-s.webp 900w, images/hero/08-l.webp 1800w" sizes="100vw" alt="" style="object-position:50% 20%" decoding="async">
+        <img class="bg" src="images/hero/09-l.webp" srcset="images/hero/09-s.webp 900w, images/hero/09-l.webp 1800w" sizes="100vw" alt="" style="object-position:50% 25%" decoding="async">
+        <img class="bg" src="images/hero/10-l.webp" srcset="images/hero/10-s.webp 900w, images/hero/10-l.webp 1800w" sizes="100vw" alt="" style="object-position:50% 30%" decoding="async">
+        <img class="bg" src="images/hero/11-l.webp" srcset="images/hero/11-s.webp 900w, images/hero/11-l.webp 1800w" sizes="100vw" alt="" style="object-position:50% 35%" decoding="async">
+        <img class="bg" src="images/hero/12-l.webp" srcset="images/hero/12-s.webp 900w, images/hero/12-l.webp 1800w" sizes="100vw" alt="" style="object-position:50% 25%" decoding="async">
       </div>
       <div class="hero-shade" aria-hidden="true"></div>
 
       <div class="hero-content">
-        <p class="hero-kicker">Gospel minister and worship leader</p>
-        <h1 class="hero-name">John Essien</h1>
-        <p class="hero-line">Host of At His Feet.</p>
+        <h1 class="hero-name">John<br>Essien</h1>
+        <p class="hero-line">Gospel minister, worship leader and host of At His Feet.</p>
         <div class="hero-actions">
           <a class="btn btn-light" href="#music"><svg class="ico"><use href="#i-play"/></svg>Watch At His Feet 2026</a>
           <a class="btn btn-outline" href="#contact">Book John</a>
@@ -77,96 +80,48 @@
           <li><a href="https://www.facebook.com/johnessienmusicofficial" rel="noopener" aria-label="Facebook"><svg><use href="#i-facebook"/></svg></a></li>
         </ul>
         <div class="slide-ui">
-          <div class="bars" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+          <span class="counter" aria-hidden="true"><span class="cur">01</span>/12</span>
           <button type="button" class="slide-toggle" aria-label="Pause slideshow"><svg class="i-pause"><use href="#i-pause"/></svg><svg class="i-play"><use href="#i-play"/></svg></button>
         </div>
+        <div class="runtime" aria-hidden="true"><span></span></div>
       </div>
     </section>
 
-    <!-- What he does -->
+    <!-- Side A: what he does, set as a tracklist -->
     <section class="section" id="what" aria-labelledby="what-title">
-      <h2 id="what-title">What John does</h2>
-      <ul class="roles">
+      <div class="side-head">
+        <p class="side">Side A</p>
+        <h2 id="what-title">What John does</h2>
+      </div>
+      <ol class="tracklist">
         <li>
-          <svg class="role-icon" aria-hidden="true"><use href="#i-mic"/></svg>
+          <span class="t-no">A1</span>
           <h3>Leads worship</h3>
           <p>John leads congregations into worship and praise, alongside choirs and live bands.</p>
         </li>
         <li>
-          <svg class="role-icon" aria-hidden="true"><use href="#i-hands"/></svg>
+          <span class="t-no">A2</span>
           <h3>Hosts At His Feet</h3>
-          <p>He convenes At His Feet at Christian Service Church, East Legon, bringing ministers and choirs together under one theme and scripture.</p>
+          <p>He convenes At His Feet at Christian Service Church, East Legon, bringing ministers and choirs together under one theme and one scripture.</p>
         </li>
         <li>
-          <svg class="role-icon" aria-hidden="true"><use href="#i-vinyl"/></svg>
+          <span class="t-no">A3</span>
           <h3>Records music</h3>
           <p>Through John Essien Music he releases songs and live recordings, including At His Feet Experience 2026.</p>
         </li>
-      </ul>
+      </ol>
     </section>
 
-    <!-- At His Feet -->
-    <section class="section" id="at-his-feet" aria-labelledby="ahf-title">
-      <h2 id="ahf-title">At His Feet</h2>
-      <p class="lede">Every event John hosts is At His Feet: an afternoon of worship, praise and exhortation at Christian Service Church, East Legon (Pinocchio).</p>
-
-      <div class="next-event">
-        <p class="label">Next edition</p>
-        <p class="next-date">Date to be announced</p>
-        <p class="muted">Follow <a href="https://www.tiktok.com/@johnessienmusic" rel="noopener">@johnessienmusic</a> to hear about it first.</p>
-      </div>
-
-      <p class="label">Past editions</p>
-      <ul class="editions">
-        <li class="edition">
-          <a class="edition-flyer flyer-link" href="images/flyers/at-his-feet-2026.jpg" aria-label="View flyer for At His Feet Experience 2026">
-            <img src="images/flyers/at-his-feet-2026.jpg" width="900" height="1277" loading="lazy" alt="">
-          </a>
-          <div>
-            <time datetime="2026-11-22">22 November 2026</time>
-            <h3>At His Feet Experience: The Revival</h3>
-            <p class="muted">Live recording. Joel 2:28.</p>
-          </div>
-        </li>
-        <li class="edition">
-          <a class="edition-flyer flyer-link" href="images/flyers/at-his-feet-2025.jpg" aria-label="View flyer for At His Feet 2025">
-            <img src="images/flyers/at-his-feet-2025.jpg" width="1400" height="933" loading="lazy" alt="">
-          </a>
-          <div>
-            <time datetime="2025-11-09">9 November 2025</time>
-            <h3>At His Feet: The Holy Ghost</h3>
-            <p class="muted">Acts 1:8.</p>
-          </div>
-        </li>
-      </ul>
-    </section>
-
-    <!-- Music -->
-    <section class="section" id="music" aria-labelledby="music-title">
-      <h2 id="music-title">Music</h2>
-      <div class="music-grid">
-        <button type="button" class="yt" data-id="4YOmRy3QRuU" aria-label="Play At His Feet Experience 2026 on YouTube">
-          <img src="https://i.ytimg.com/vi/4YOmRy3QRuU/maxresdefault.jpg" width="1280" height="720" loading="lazy" alt="">
-          <span class="yt-play" aria-hidden="true"><svg><use href="#i-play"/></svg></span>
-        </button>
-        <div>
-          <h3>At His Feet Experience 2026</h3>
-          <p class="muted">The live recording from The Revival, 22 November 2026. Watch it here, then follow John for new songs and worship moments.</p>
-          <ul class="links">
-            <li><a href="https://www.youtube.com/@johnessienmusicofficial" rel="noopener"><svg><use href="#i-youtube"/></svg>YouTube</a></li>
-            <li><a href="https://www.tiktok.com/@johnessienmusic" rel="noopener"><svg><use href="#i-tiktok"/></svg>TikTok</a></li>
-            <li><a href="https://www.facebook.com/johnessienmusicofficial" rel="noopener"><svg><use href="#i-facebook"/></svg>Facebook</a></li>
-          </ul>
-        </div>
-      </div>
-    </section>
-
-    <!-- About -->
+    <!-- About: portrait in a record sleeve -->
     <section class="section about" id="about" aria-labelledby="about-title">
-      <figure class="about-photo">
-        <img src="images/portrait-prayer.jpg" width="1200" height="1800" loading="lazy" alt="John Essien in a red shirt, eyes closed, hands clasped over his heart in prayer.">
+      <figure class="lp">
+        <div class="lp-sleeve">
+          <img src="images/frames/about.jpg" width="1000" height="1000" loading="lazy" alt="John Essien smiling in a white kaftan, hands clasped.">
+        </div>
+        <span class="record" aria-hidden="true"><span class="record-label"><img src="images/brand/mark-navy.png" width="403" height="374" alt=""></span></span>
       </figure>
       <div class="about-text">
+        <p class="side">A4</p>
         <h2 id="about-title">About John</h2>
         <p class="about-lead">Worship. Praise. Exhortation.</p>
         <p>John Essien is a gospel minister based in Accra. Through John Essien Music he leads worship and brings ministers together to sing, pray and preach.</p>
@@ -174,54 +129,120 @@
       </div>
     </section>
 
-    <!-- Gallery -->
-    <section class="section" id="gallery" aria-labelledby="gallery-title">
-      <h2 id="gallery-title">Gallery</h2>
-      <p class="lede">At His Feet Experience 2026. Photos by Bush Photography.</p>
-      <ul class="shots">
-        <li><a href="images/gallery/IMG_8369.jpg" class="shot"><img src="images/thumbs/IMG_8369.jpg" loading="lazy" alt="Essien singing with one arm raised toward the lights."></a></li>
-        <li><a href="images/gallery/IMG_8363.jpg" class="shot"><img src="images/thumbs/IMG_8363.jpg" loading="lazy" alt="Black and white close-up of Essien singing with his eyes closed."></a></li>
-        <li><a href="images/gallery/IMG_8236.jpg" class="shot"><img src="images/thumbs/IMG_8236.jpg" loading="lazy" alt="Essien bent low on stage, handkerchief raised above his head."></a></li>
-        <li><a href="images/gallery/IMG_8313.jpg" class="shot"><img src="images/thumbs/IMG_8313.jpg" loading="lazy" alt="Essien singing with his hand open toward the congregation."></a></li>
-        <li><a href="images/gallery/IMG_8551.jpg" class="shot"><img src="images/thumbs/IMG_8551.jpg" loading="lazy" alt="Essien with arms outstretched as a singer joins him on stage."></a></li>
-        <li><a href="images/gallery/IMG_8514.jpg" class="shot"><img src="images/thumbs/IMG_8514.jpg" loading="lazy" alt="Essien and a backing singer on stage beneath the church banner."></a></li>
-        <li><a href="images/gallery/IMG_8238.jpg" class="shot"><img src="images/thumbs/IMG_8238.jpg" loading="lazy" alt="Essien seen from behind, waving a white handkerchief to the room."></a></li>
-        <li><a href="images/gallery/IMG_8530.jpg" class="shot"><img src="images/thumbs/IMG_8530.jpg" loading="lazy" alt="Essien leading the choir, dressed in white and red, on stage."></a></li>
-        <li><a href="images/gallery/IMG_8251.jpg" class="shot"><img src="images/thumbs/IMG_8251.jpg" loading="lazy" alt="Black and white photo of Essien on stage with one arm raised."></a></li>
-        <li><a href="images/gallery/IMG_8253.jpg" class="shot"><img src="images/thumbs/IMG_8253.jpg" loading="lazy" alt="Backing singers in grey shirts singing into microphones."></a></li>
-        <li><a href="images/gallery/IMG_8254.jpg" class="shot"><img src="images/thumbs/IMG_8254.jpg" loading="lazy" alt="Black and white photo of a backing singer mid-song."></a></li>
-        <li><a href="images/gallery/IMG_8295.jpg" class="shot"><img src="images/thumbs/IMG_8295.jpg" loading="lazy" alt="Drummer playing under warm orange stage light."></a></li>
-        <li><a href="images/gallery/IMG_8298.jpg" class="shot"><img src="images/thumbs/IMG_8298.jpg" loading="lazy" alt="Keyboard player smiling as he plays."></a></li>
-        <li><a href="images/gallery/IMG_8282.jpg" class="shot"><img src="images/thumbs/IMG_8282.jpg" loading="lazy" alt="Trumpet player resting between parts at the keyboards."></a></li>
-        <li><a href="images/gallery/IMG_8243.jpg" class="shot"><img src="images/thumbs/IMG_8243.jpg" loading="lazy" alt="Wide view of the hall with Essien on stage and the congregation standing."></a></li>
-        <li><a href="images/gallery/IMG_8326.jpg" class="shot"><img src="images/thumbs/IMG_8326.jpg" loading="lazy" alt="A woman in the congregation with both arms raised in worship."></a></li>
-        <li><a href="images/gallery/IMG_8327.jpg" class="shot"><img src="images/thumbs/IMG_8327.jpg" loading="lazy" alt="A man worshipping with both hands lifted high."></a></li>
-        <li><a href="images/gallery/IMG_8338.jpg" class="shot"><img src="images/thumbs/IMG_8338.jpg" loading="lazy" alt="A worshipper in white with one arm raised among the congregation."></a></li>
-        <li><a href="images/gallery/IMG_8201.jpg" class="shot"><img src="images/thumbs/IMG_8201.jpg" loading="lazy" alt="A worshipper in a white robe holding a banner, lit by warm stage light."></a></li>
-        <li><a href="images/gallery/IMG_8191.jpg" class="shot"><img src="images/thumbs/IMG_8191.jpg" loading="lazy" alt="Black and white photo of worshippers holding a banner that reads The Name of Jesus."></a></li>
-        <li><a href="images/gallery/IMG_8265.jpg" class="shot"><img src="images/thumbs/IMG_8265.jpg" loading="lazy" alt="The stage and choir seen from the back of the packed hall."></a></li>
-        <li><a href="images/gallery/IMG_8641.jpg" class="shot"><img src="images/thumbs/IMG_8641.jpg" loading="lazy" alt="Wide view of the stage lights and the full congregation."></a></li>
+    <!-- Side B: At His Feet, past editions as ticket stubs -->
+    <section class="section" id="at-his-feet" aria-labelledby="ahf-title">
+      <div class="side-head">
+        <p class="side">Side B</p>
+        <h2 id="ahf-title">At His Feet</h2>
+      </div>
+      <p class="lede">Every event John hosts is At His Feet: an afternoon of worship, praise and exhortation at Christian Service Church, East Legon (Pinocchio).</p>
+
+      <div class="next">
+        <p class="next-label">Next edition</p>
+        <p class="next-date">Date to be announced</p>
+        <p class="muted">Follow <a href="https://www.tiktok.com/@johnessienmusic" rel="noopener">@johnessienmusic</a> to hear about it first.</p>
+      </div>
+
+      <ul class="tickets">
+        <li class="ticket">
+          <a class="ticket-art flyer-link" href="images/flyers/at-his-feet-2026.jpg" aria-label="View flyer for At His Feet Experience 2026">
+            <img src="images/flyers/at-his-feet-2026.jpg" width="900" height="1277" loading="lazy" alt="">
+          </a>
+          <div class="ticket-body">
+            <p class="ticket-kind">Live recording</p>
+            <h3>At His Feet Experience: The Revival</h3>
+            <p class="muted">Christian Service Church, East Legon</p>
+          </div>
+          <div class="ticket-stub">
+            <time datetime="2026-11-22"><span>22</span>Nov 2026</time>
+            <span class="stub-note">Joel 2:28</span>
+          </div>
+        </li>
+        <li class="ticket">
+          <a class="ticket-art flyer-link" href="images/flyers/at-his-feet-2025.jpg" aria-label="View flyer for At His Feet 2025">
+            <img src="images/flyers/at-his-feet-2025.jpg" width="1400" height="933" loading="lazy" alt="">
+          </a>
+          <div class="ticket-body">
+            <p class="ticket-kind">Worship, praise, exhortation</p>
+            <h3>At His Feet: The Holy Ghost</h3>
+            <p class="muted">Christian Service Church, East Legon</p>
+          </div>
+          <div class="ticket-stub">
+            <time datetime="2025-11-09"><span>09</span>Nov 2025</time>
+            <span class="stub-note">Acts 1:8</span>
+          </div>
+        </li>
       </ul>
     </section>
 
-    <dialog class="viewer" aria-label="Photo viewer">
-      <img src="" alt="">
-      <div class="viewer-controls">
-        <button type="button" class="viewer-prev">Previous</button>
-        <button type="button" class="viewer-next">Next</button>
-        <button type="button" class="viewer-close">Close</button>
+    <!-- Music -->
+    <section class="section" id="music" aria-labelledby="music-title">
+      <div class="side-head">
+        <p class="side">B2</p>
+        <h2 id="music-title">Music</h2>
       </div>
-    </dialog>
+      <div class="music-grid">
+        <div class="monitor">
+          <button type="button" class="yt" data-id="4YOmRy3QRuU" aria-label="Play At His Feet Experience 2026 on YouTube">
+            <img src="https://i.ytimg.com/vi/4YOmRy3QRuU/maxresdefault.jpg" width="1280" height="720" loading="lazy" alt="">
+            <span class="yt-play" aria-hidden="true"><svg><use href="#i-play"/></svg></span>
+          </button>
+          <p class="monitor-cap"><span class="rec" aria-hidden="true"></span>At His Feet Experience 2026, live</p>
+        </div>
+        <div>
+          <h3>At His Feet Experience 2026</h3>
+          <p class="muted">The live recording from The Revival, 22 November 2026. Watch it here, then follow John for new songs and worship moments.</p>
+          <ul class="links">
+          <li><a href="https://www.youtube.com/@johnessienmusicofficial" rel="noopener"><svg><use href="#i-youtube"/></svg>YouTube</a></li>
+          <li><a href="https://www.tiktok.com/@johnessienmusic" rel="noopener"><svg><use href="#i-tiktok"/></svg>TikTok</a></li>
+          <li><a href="https://www.facebook.com/johnessienmusicofficial" rel="noopener"><svg><use href="#i-facebook"/></svg>Facebook</a></li>
+          </ul>
+        </div>
+      </div>
+    </section>
 
-    <!-- Contact -->
+    <!-- Gallery teaser: five photos in five music formats -->
+    <section class="section crate-section" id="gallery" aria-labelledby="gallery-title">
+      <div class="side-head">
+        <p class="side">B3</p>
+        <h2 id="gallery-title">Gallery</h2>
+      </div>
+      <div class="crate">
+        <figure class="fr fr-sleeve">
+          <div class="lp-sleeve"><img src="images/frames/sleeve.jpg" width="900" height="900" loading="lazy" alt="John Essien smiling, palms pressed together."></div>
+          <span class="record" aria-hidden="true"><span class="record-label"><img src="images/brand/mark-navy.png" width="403" height="374" alt=""></span></span>
+        </figure>
+        <figure class="fr fr-single">
+          <div class="single-record" aria-hidden="true"></div>
+          <img class="single-sleeve" src="images/frames/single.jpg" width="700" height="700" loading="lazy" alt="John Essien on stage with one arm raised.">
+        </figure>
+        <figure class="fr fr-cd">
+          <img src="images/frames/cd.jpg" width="700" height="700" loading="lazy" alt="John Essien singing with an arm stretched toward the lights.">
+        </figure>
+        <figure class="fr fr-cassette">
+          <div class="cassette-label"><img src="images/frames/cassette.jpg" width="800" height="440" loading="lazy" alt="John Essien with his arms wide across the stage."></div>
+          <div class="cassette-window" aria-hidden="true"><span class="reel"></span><span class="tape"></span><span class="reel"></span></div>
+        </figure>
+        <figure class="fr fr-pass">
+          <span class="pass-slot" aria-hidden="true"></span>
+          <img src="images/frames/pass.jpg" width="560" height="672" loading="lazy" alt="John Essien singing, hand open toward the congregation.">
+          <figcaption><strong>John Essien</strong>Artist, At His Feet 2026</figcaption>
+        </figure>
+      </div>
+      <a class="btn btn-navy view-all" href="gallery.html">View gallery<svg class="ico"><use href="#i-arrow"/></svg></a>
+    </section>
+
+    <!-- Booking, set like the credits on a back cover -->
     <section class="contact" id="contact" aria-labelledby="contact-title">
       <div class="contact-inner">
         <h2 id="contact-title">Book John</h2>
-        <p>For ministrations, event information and sponsorship, call or message John Essien Music.</p>
-        <ul class="phones">
-          <li><a href="tel:+233500444160">050 044 4160</a></li>
-          <li><a href="tel:+233598803940">059 880 3940</a></li>
-        </ul>
+        <p class="contact-note">For ministrations, event information and sponsorship, call or message John Essien Music.</p>
+        <dl class="credits">
+          <div><dt>Bookings</dt><dd><a href="tel:+233500444160">050 044 4160</a></dd></div>
+          <div><dt>Events and sponsorship</dt><dd><a href="tel:+233598803940">059 880 3940</a></dd></div>
+          <div><dt>Home church</dt><dd>Christian Service Church, East Legon</dd></div>
+          <div><dt>Photography</dt><dd>Bush Photography</dd></div>
+        </dl>
         <ul class="links links-light">
           <li><a href="https://www.youtube.com/@johnessienmusicofficial" rel="noopener"><svg><use href="#i-youtube"/></svg>YouTube</a></li>
           <li><a href="https://www.tiktok.com/@johnessienmusic" rel="noopener"><svg><use href="#i-tiktok"/></svg>TikTok</a></li>

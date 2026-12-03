@@ -1,33 +1,26 @@
 (function () {
   const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
-  /* ---------- Hero background slideshow ---------- */
+  /* ---------- Hero background slideshow: hard cuts, fast ---------- */
   const hero = document.querySelector('.hero');
   if (hero) {
     const slides = Array.from(hero.querySelectorAll('.bg'));
-    const bars = Array.from(hero.querySelectorAll('.bars i'));
     const toggle = hero.querySelector('.slide-toggle');
-    const ms = 1500;
+    const cur = hero.querySelector('.counter .cur');
+    const line = hero.querySelector('.runtime span');
+    const ms = 800;
     let index = 0;
     let timer = null;
     let paused = reduceMotion;
-    let ready = false;
 
-    // Fetch the other photos after the first one shows, so each change is instant.
+    // Decode the rest once the page has loaded, so every cut is instant.
     function preload() {
-      if (ready) return;
-      ready = true;
       slides.slice(1).forEach((img) => { if (img.decode) img.decode().catch(() => {}); });
     }
 
-    function paintBars() {
-      bars.forEach((b, i) => {
-        b.classList.remove('on');
-        b.classList.toggle('done', i < index);
-      });
-      const cur = bars[index];
-      void cur.offsetWidth; // restart the fill
-      cur.classList.add('on');
+    function paint() {
+      cur.textContent = String(index + 1).padStart(2, '0');
+      line.style.width = ((index + 1) / slides.length * 100) + '%';
     }
 
     function go(i) {
@@ -35,31 +28,30 @@
       index = (i + slides.length) % slides.length;
       const s = slides[index];
       s.style.animation = 'none';
-      void s.offsetWidth;
+      void s.offsetWidth; // restart the push-in
       s.style.animation = '';
       s.classList.add('is-active');
-      paintBars();
+      paint();
       schedule();
     }
 
     function schedule() {
       clearTimeout(timer);
-      if (!paused) timer = setTimeout(() => go(index + 1), ms);
+      if (!paused && !document.hidden) timer = setTimeout(() => go(index + 1), ms);
     }
 
     function setPaused(p) {
       paused = p;
       hero.classList.toggle('is-paused', p);
       toggle.setAttribute('aria-label', p ? 'Play slideshow' : 'Pause slideshow');
-      if (p) clearTimeout(timer); else { paintBars(); schedule(); }
+      schedule();
     }
 
     toggle.addEventListener('click', () => setPaused(!paused));
-    document.addEventListener('visibilitychange', () => {
-      if (document.hidden) clearTimeout(timer); else schedule();
-    });
+    document.addEventListener('visibilitychange', schedule);
     if (document.readyState === 'complete') preload(); else window.addEventListener('load', preload);
 
+    paint();
     setPaused(paused);
   }
 
