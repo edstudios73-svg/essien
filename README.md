@@ -14,7 +14,9 @@ Edit `index.html`:
 - **Past editions**: add a new row to the events list, and put its flyer in `images/flyers/`.
 - **Music**: the YouTube video id is on the `.yt` button (`data-id`). Swap it for a newer video any time.
 - **Hero slideshow**: 12 black-and-white photos in `images/hero/` (`NN-l.webp` for large screens, `NN-s.webp` for phones), shown as hard cuts. Speed is `ms` in `script.js` and `--slide` in `styles.css` (0.8 seconds). Update the `/12` counter in `index.html` if you add or remove slides.
-- **Home sections**: What John does (three photo cards from `images/cards/`), About, Music (album card, cover `images/cards/album.jpg`), At His Feet events, Gallery (five photos and a **View gallery** button to `gallery.html`), Booking.
+- **Home sections**: What John does (three photo cards from `images/cards/`), About, Music (three releases with covers in `images/music/`: The Name of Jesus on Boomplay, ADONAI on Audiomack, At His Feet Experience on YouTube), At His Feet events, Gallery (five photos and a **View gallery** button to `gallery.html`), Booking.
+- **Buttons and thumbnails**: 3px corners on buttons, 2px on images (`--btn-radius`, `--radius` in `styles.css`). Brand icons come from Simple Icons; the Boomplay icon is `images/icons/boomplay.png`.
+- **Gallery page**: three sets (Praise Night, At His Feet Experience 2026, Portraits). Praise Night photos are `PN_*.jpg`.
 - **Fonts**: Instrument Serif for headings, Geist for text, Geist Mono for small details.
 - **Contact**: phone numbers and socials (YouTube, TikTok, Facebook) in the hero and at the bottom.
 - **Brand**: logo files in `images/brand/`. The only colours are the logo navy `#0A1648` and white.
