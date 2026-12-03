@@ -14,7 +14,8 @@ Edit `index.html`:
 - **Past editions**: add a new row to the events list, and put its flyer in `images/flyers/`.
 - **Music**: the YouTube video id is on the `.yt` button (`data-id`). Swap it for a newer video any time.
 - **Hero slideshow**: 12 black-and-white photos in `images/hero/` (`NN-l.webp` for large screens, `NN-s.webp` for phones), shown as hard cuts. Speed is `ms` in `script.js` and `--slide` in `styles.css` (0.8 seconds). Update the `/12` counter in `index.html` if you add or remove slides.
-- **Home collage**: five photos in music formats (record sleeve, 7-inch single, CD case, cassette, backstage pass), from `images/frames/`. **View gallery** opens `gallery.html`, which holds every photo.
+- **Home sections**: What John does (three photo cards from `images/cards/`), About, Music (album card, cover `images/cards/album.jpg`), At His Feet events, Gallery (five photos and a **View gallery** button to `gallery.html`), Booking.
+- **Fonts**: Instrument Serif for headings, Geist for text, Geist Mono for small details.
 - **Contact**: phone numbers and socials (YouTube, TikTok, Facebook) in the hero and at the bottom.
 - **Brand**: logo files in `images/brand/`. The only colours are the logo navy `#0A1648` and white.
 

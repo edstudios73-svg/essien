@@ -55,19 +55,6 @@
     setPaused(paused);
   }
 
-  /* ---------- YouTube: load the player only when asked ---------- */
-  document.querySelectorAll('.yt').forEach((btn) => {
-    btn.addEventListener('click', () => {
-      const iframe = document.createElement('iframe');
-      iframe.src = 'https://www.youtube-nocookie.com/embed/' + btn.dataset.id + '?autoplay=1&rel=0';
-      iframe.title = 'At His Feet Experience 2026';
-      iframe.allow = 'accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture';
-      iframe.allowFullscreen = true;
-      btn.replaceChildren(iframe);
-      btn.removeAttribute('aria-label');
-    }, { once: true });
-  });
-
   /* ---------- Photo viewer for the gallery and flyers ---------- */
   const viewer = document.querySelector('.viewer');
   if (viewer) {
