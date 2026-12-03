@@ -16,7 +16,7 @@ Edit `index.html`:
 - **Hero slideshow**: 12 black-and-white photos in `images/hero/` (`NN-l.webp` for large screens, `NN-s.webp` for phones), shown as hard cuts. Speed is `ms` in `script.js` and `--slide` in `styles.css` (0.8 seconds). Update the `/12` counter in `index.html` if you add or remove slides.
 - **Home sections**: What John does (three photo cards from `images/cards/`), About, Music (three releases with covers in `images/music/`: The Name of Jesus on Boomplay, ADONAI on Audiomack, At His Feet Experience on YouTube), At His Feet events, Gallery (five photos and a **View gallery** button to `gallery.html`), Booking.
 - **Buttons and thumbnails**: 3px corners on buttons, 2px on images (`--btn-radius`, `--radius` in `styles.css`). Brand icons come from Simple Icons; the Boomplay icon is `images/icons/boomplay.png`.
-- **Gallery page**: three sets (Praise Night, At His Feet Experience 2026, Portraits). Praise Night photos are `PN_*.jpg`.
+- **Gallery page**: sections by year. 2026 At His Feet is a 4-column grid (first 12 shown, then "Show all"); 2025 Praise Night is a carousel; Portraits is one row. Praise Night photos are `PN_*.jpg`.
 - **Social preview**: `images/og/john-essien.jpg` and `images/og/john-essien-gallery.jpg` (1200x630), set in the `og:` and `twitter:` tags at the top of each page.
 - **Fonts**: Instrument Serif for headings, Geist for text, Geist Mono for small details.
 - **Contact**: phone numbers and socials (YouTube, TikTok, Facebook) in the hero and at the bottom.

@@ -79,7 +79,7 @@
       viewer.showModal();
     };
 
-    const shots = Array.from(document.querySelectorAll('.shots .shot'));
+    const shots = Array.from(document.querySelectorAll('.shot'));
     shots.forEach((a, i) => a.addEventListener('click', (e) => { e.preventDefault(); open(shots, i, a); }));
     document.querySelectorAll('.flyer-link').forEach((a) => a.addEventListener('click', (e) => { e.preventDefault(); open([a], 0, a); }));
 
@@ -94,6 +94,21 @@
     });
     viewer.addEventListener('close', () => { if (opener) opener.focus(); });
   }
+
+  /* ---------- Gallery: carousel arrows and "show all" ---------- */
+  document.querySelectorAll('[data-scroll]').forEach((btn) => {
+    btn.addEventListener('click', () => {
+      const track = document.getElementById(btn.dataset.scroll);
+      track.scrollBy({ left: track.clientWidth * 0.9 * Number(btn.dataset.dir), behavior: reduceMotion ? 'auto' : 'smooth' });
+    });
+  });
+  document.querySelectorAll('[data-expand]').forEach((btn) => {
+    btn.addEventListener('click', () => {
+      document.getElementById(btn.dataset.expand).classList.remove('is-collapsed');
+      btn.setAttribute('aria-expanded', 'true');
+      btn.hidden = true;
+    });
+  });
 
   const year = document.getElementById('year');
   if (year) year.textContent = new Date().getFullYear();
