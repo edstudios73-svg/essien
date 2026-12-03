@@ -255,8 +255,21 @@ img.ico { width: 1.1em; height: 1.1em; border-radius: 50%; }
 .contact .socials { margin-top: 2rem; }
 
 /* Footer */
-.site-footer { max-width: var(--max); margin: 0 auto; display: flex; justify-content: space-between; align-items: center; gap: 1rem; padding: 2rem var(--gutter); font-size: .875rem; color: var(--grey); }
-.site-footer img { width: 112px; }
+.btn-note { opacity: .7; font-size: .8em; }
+.site-footer { background: #060D30; color: rgba(255,255,255,.7); font-size: .95rem; overflow: hidden; }
+.footer-inner { max-width: var(--max); margin: 0 auto; padding: clamp(3.5rem, 7vw, 5rem) var(--gutter) 1.5rem; }
+.footer-top { display: grid; grid-template-columns: 1.4fr 1fr 1.2fr 1fr; gap: 2.5rem; }
+.footer-brand img { width: 140px; margin-bottom: 1rem; }
+.footer-brand p { max-width: 17rem; }
+.footer-col .meta { margin-bottom: 1rem; color: rgba(255,255,255,.45); }
+.footer-col ul { display: grid; gap: .6rem; margin: 0; padding: 0; list-style: none; }
+.footer-col a { color: var(--white); text-decoration: none; }
+.footer-col a:hover { text-decoration: underline; text-underline-offset: .25em; }
+.footer-col span { display: block; font-size: .8rem; color: rgba(255,255,255,.5); }
+.footer-social a { display: inline-flex; align-items: center; gap: .6rem; }
+.footer-word { margin: clamp(3rem, 6vw, 4.5rem) 0 0; font-family: var(--serif); font-size: clamp(4.5rem, 17vw, 15rem); line-height: .8; padding-bottom: .18em; letter-spacing: -.02em; color: var(--white); white-space: nowrap; text-align: center; }
+.footer-bottom { display: flex; justify-content: space-between; gap: 1rem; padding-top: 1.25rem; margin-top: 1.5rem; border-top: 1px solid rgba(255,255,255,.15); font-size: .85rem; }
+.footer-bottom a { color: var(--white); }
 
 @media (max-width: 56rem) {
   .grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
@@ -271,6 +284,8 @@ img.ico { width: 1.1em; height: 1.1em; border-radius: 50%; }
   .cards .card:last-child img { aspect-ratio: 16 / 10; }
   .about, .events { grid-template-columns: 1fr; }
   .story-top { grid-template-columns: 1fr; }
+  .footer-top { grid-template-columns: 1fr 1fr; }
+  .footer-brand { grid-column: span 2; }
   .timeline { grid-template-columns: none; grid-auto-flow: column; grid-auto-columns: 13rem; overflow-x: auto; scroll-snap-type: x mandatory; margin: 0 calc(var(--gutter) * -1); padding: 0 var(--gutter) .5rem; scrollbar-width: none; }
   .timeline::before { left: var(--gutter); right: auto; width: calc(7 * 13rem + 6 * 1.25rem); }
   .timeline { scroll-padding-left: var(--gutter); }

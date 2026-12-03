@@ -26,7 +26,7 @@
   <link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&family=Geist+Mono:wght@400;500&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
 </head>
-<body class="page-light">
+<body id="top" class="page-light">
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
     <symbol id="i-play" viewBox="0 0 24 24"><path fill="currentColor" d="M8 5.5v13a1 1 0 0 0 1.5.86l10.4-6.5a1 1 0 0 0 0-1.72L9.5 4.64A1 1 0 0 0 8 5.5Z"/></symbol>
     <symbol id="i-pause" viewBox="0 0 24 24"><path fill="currentColor" d="M7 5h3.5v14H7zM13.5 5H17v14h-3.5z"/></symbol>
@@ -256,8 +256,46 @@
   </dialog>
 
   <footer class="site-footer">
-    <img src="images/brand/logo-navy.png" width="900" height="418" alt="John Essien Music" loading="lazy">
-    <p>© <span id="year">2026</span> John Essien Music</p>
+    <div class="footer-inner">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <img src="images/brand/logo-white.png" width="900" height="418" alt="John Essien Music" loading="lazy">
+          <p>Gospel minister, worship leader and host of At His Feet.</p>
+        </div>
+        <nav class="footer-col" aria-label="Footer">
+          <p class="meta">Explore</p>
+          <ul>
+            <li><a href="index.html#about">About</a></li>
+            <li><a href="index.html#story">Where it began</a></li>
+            <li><a href="index.html#music">Music</a></li>
+            <li><a href="index.html#events">At His Feet</a></li>
+            <li><a href="gallery.html">Gallery</a></li>
+          </ul>
+        </nav>
+        <div class="footer-col">
+          <p class="meta">Bookings</p>
+          <ul>
+            <li><a href="tel:+233553980015">055 398 0015</a></li>
+            <li><a href="tel:+233598803940">059 880 3940</a> <span>Henry Keys, manager</span></li>
+            <li><span>Christian Service Church, East Legon</span></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <p class="meta">Follow</p>
+          <ul class="footer-social">
+            <li><a href="https://www.youtube.com/@johnessienmusicofficial" rel="noopener"><svg class="ico"><use href="#i-youtube"/></svg>YouTube</a></li>
+            <li><a href="https://www.tiktok.com/@johnessienmusic" rel="noopener"><svg class="ico"><use href="#i-tiktok"/></svg>TikTok</a></li>
+            <li><a href="https://www.facebook.com/johnessienmusicofficial" rel="noopener"><svg class="ico"><use href="#i-facebook"/></svg>Facebook</a></li>
+            <li><a href="https://audiomack.com/johnessienmusicgh" rel="noopener"><svg class="ico"><use href="#i-audiomack"/></svg>Audiomack</a></li>
+          </ul>
+        </div>
+      </div>
+      <p class="footer-word" aria-hidden="true">John Essien</p>
+      <div class="footer-bottom">
+        <p>© <span id="year">2026</span> John Essien Music</p>
+        <a href="#top">Back to top</a>
+      </div>
+    </div>
   </footer>
   <script src="script.js"></script>
 </body>
