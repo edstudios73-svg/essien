@@ -17,7 +17,7 @@ Edit `index.html`:
 - **Home sections**: What John does (three photo cards from `images/cards/`), About, Music (three releases with covers in `images/music/`: The Name of Jesus on Boomplay, ADONAI on Audiomack, At His Feet Experience on YouTube), At His Feet events, Gallery (five photos and a **View gallery** button to `gallery.html`), Booking.
 - **Buttons and thumbnails**: 3px corners on buttons, 2px on images (`--btn-radius`, `--radius` in `styles.css`). Brand icons come from Simple Icons; the Boomplay icon is `images/icons/boomplay.png`.
 - **Gallery page**: three sets (Praise Night, At His Feet Experience 2026, Portraits). Praise Night photos are `PN_*.jpg`.
-- **Social preview**: `images/og/home.jpg` and `images/og/gallery.jpg` (1200x630), set in the `og:` and `twitter:` tags at the top of each page.
+- **Social preview**: `images/og/john-essien.jpg` and `images/og/john-essien-gallery.jpg` (1200x630), set in the `og:` and `twitter:` tags at the top of each page.
 - **Fonts**: Instrument Serif for headings, Geist for text, Geist Mono for small details.
 - **Contact**: phone numbers and socials (YouTube, TikTok, Facebook) in the hero and at the bottom.
 - **Brand**: logo files in `images/brand/`. The only colours are the logo navy `#0A1648` and white.
